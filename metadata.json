@@ -1,0 +1,6 @@
+{
+  "name": "AI 智能健身达人",
+  "description": "一款结合 AI 智能教练定制计划、训练动作指引、见解知识库与卡路里记录的综合智慧健康健美伴侣工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
